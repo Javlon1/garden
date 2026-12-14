@@ -1,0 +1,360 @@
+#header {
+    width: 100%;
+    padding: 30px;
+    background-color: #FFFFFF;
+    border: 1px solid #DDDDDD;
+}
+
+.header__nav {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    align-items: center;
+}
+
+.header__nav__list {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.header__nav__list a {
+    font-size: 20px;
+    font-weight: 500;
+    color: #282828;
+    transition: all .3s ease;
+}
+
+.header__nav__list a:hover {
+    color: blue;
+}
+
+/* HERO */
+
+#hero {
+    padding-bottom: 210px;
+    background-image: url(/img/img.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 100%;
+}
+
+.hero__info {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.hero__title {
+    font-size: 96px;
+    line-height: 110.00000000000001%;
+    color: #FFFFFF;
+    font-weight: 700;
+}
+
+.hero__btn {
+    align-self: flex-start;
+    padding: 16px 56px;
+    border: none;
+    border-radius: radius small;
+    background-color: #339933;
+
+    font-size: 20px;
+    font-weight: 600;
+    color: #FFFFFF;
+}
+
+/* CATEGORIES */
+
+.categories__section__title h2 {
+    font-size: 64px;
+    font-weight: 700;
+    line-height: 110.00000000000001%;
+    letter-spacing: 0%;
+    color: #282828;
+    margin-bottom: 40px;
+}
+
+.categories__wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    width: 100%;
+}
+
+.categories__card {
+    width: 23%;
+    border-radius: 8px;
+}
+
+.categories__img__wrapper {
+    width: 100%;
+}
+
+.categories__img__wrapper img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.categories__img__wrapper img:hover {
+    transform: translateY(-10px);
+}
+
+.categories__card__title {
+    font-size: 20px;
+    font-weight: 500;
+    color: #282828;
+    line-height: 130%;
+    text-align: center;
+    letter-spacing: 0%;
+    margin-top: 16px;
+}
+
+/* FORM */
+
+.form__main__wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    width: 100%;
+    padding: 32px;
+    background: linear-gradient(#0B710B, #339933);
+    border-radius: 20px;
+}
+
+.form__title {
+    text-align: center;
+    font-size: 64px;
+    font-weight: 700;
+    color: #FFFFFF;
+    line-height: 110.00000000000001%;
+}
+
+.form__bottom {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+form {
+    width: 510px;
+}
+
+.input__wrapper {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+input {
+    width: 100%;
+    background-color: transparent;
+    border: 1px solid #FFFFFF;
+    padding: 16px 32px;
+    outline: none;
+
+    font-size: 20px;
+    font-weight: 500;
+    color: white;
+    line-height: 130%;
+}
+
+input:focus {
+    border: 1px solid cyan;
+}
+
+.form__btn {
+    width: 100%;
+    margin-top: 32px;
+    background-color: #FFFFFF;
+    padding: 16px;
+    border-radius: 2px;
+    border: none;
+
+    font-size: 20px;
+    font-weight: 600;
+    color: #282828;
+    line-height: 130%;
+}
+
+/* SALE */
+
+.sale__section__title h2 {
+    font-size: 64px;
+    font-weight: 700;
+    line-height: 110.00000000000001%;
+    letter-spacing: 0%;
+    color: #282828;
+    margin-bottom: 40px;
+}
+
+.sale__wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.sale__box {
+    width: 23%;
+    border-radius: 8px;
+    border: 1px solid #DDDDDD;
+}
+
+.sale__img {
+    width: 100%;
+}
+
+.sale__img img {
+    width: 100%;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+    transition: all .3s ease;
+}
+
+.sale__img img:hover {
+    transform: scale(1.01);
+}
+
+.sale__info {
+    padding: 32px;
+    margin-top: 20px;
+}
+
+.sale__info p {
+    font-size: 20px;
+    font-weight: 500;
+    color: #282828;
+    line-height: 130%;
+    letter-spacing: 0%;
+}
+
+.sale__info div {
+    display: flex;
+    gap: 16px;
+    align-items: flex-end;
+}
+
+.sale__info h3 {
+    font-size: 40px;
+    font-weight: 600;
+    color: #282828;
+    line-height: 110.00000000000001%;
+    letter-spacing: 0%;
+}
+
+.sale__info h4 {
+    font-size: 20px;
+    font-weight: 400;
+    letter-spacing: 0%;
+    color: #8B8B8B;
+    text-decoration: line-through;
+    line-height: 130%;
+}
+
+/* CONTACT */
+
+.contact__section__title h2 {
+    font-size: 64px;
+    font-weight: 700;
+    line-height: 110.00000000000001%;
+    letter-spacing: 0%;
+    color: #282828;
+    margin-bottom: 40px;
+}
+
+.contact__main__wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    width: 100%;
+}
+
+.contact__top,
+.contact__middle {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.contact__tall__box {
+    width: 780px;
+    padding: 32px;
+    border-radius: 20px;
+    background-color: #F1F3F4;
+}
+
+.contact__info {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.contact__info p {
+    font-size: 20px;
+    font-weight: 500;
+    color: #8B8B8B;
+    letter-spacing: 0%;
+    line-height: 130%;
+}
+
+.contact__info h3 {
+    font-size: 40px;
+    font-weight: 600;
+    color: #282828;
+    line-height: 110.00000000000001%;
+    letter-spacing: 0%;
+}
+
+.contact__short__box {
+    width: 548px;
+    padding: 32px;
+    border-radius: 20px;
+    background-color: #F1F3F4;
+}
+
+.contact__icon__wrapper {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.isit {
+    padding-bottom: 76px;
+}
+
+.contact__bottom {
+    width: 100%;
+    border-radius: 20px;
+    background-image: url(/img/map.png);
+    background-repeat: no-repeat;
+    background-size: 100%;
+    background-position: center;
+    height: 350px;
+}
+
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.45);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+.modal-box {
+    background-color: #0B710B;
+    padding: 20px;
+    border-radius: 10px;
+    color: #FFFFFF;
+}
+
+.logout {
+    border: none;
+    background-color: transparent;
+    font-weight: 700;
+    float: right;
+}

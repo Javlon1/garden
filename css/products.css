@@ -1,0 +1,251 @@
+#header {
+    width: 100%;
+    padding: 30px;
+    background-color: #FFFFFF;
+    border: 1px solid #DDDDDD;
+}
+
+.header__nav {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    align-items: center;
+}
+
+.header__nav__list {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.header__nav__list a {
+    font-size: 20px;
+    font-weight: 500;
+    color: #282828;
+    transition: all .3s ease;
+}
+
+.header__nav__list a:hover {
+    color: blue;
+}
+
+.contact__section__title h2 {
+    font-size: 64px;
+    font-weight: 700;
+    line-height: 110.00000000000001%;
+    letter-spacing: 0%;
+    color: #282828;
+    margin-bottom: 40px;
+}
+
+.contact__main__wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    width: 100%;
+}
+
+.contact__top,
+.contact__middle {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.contact__tall__box {
+    width: 780px;
+    padding: 32px;
+    border-radius: 20px;
+    background-color: #F1F3F4;
+}
+
+.contact__info {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.contact__info p {
+    font-size: 20px;
+    font-weight: 500;
+    color: #8B8B8B;
+    letter-spacing: 0%;
+    line-height: 130%;
+}
+
+.contact__info h3 {
+    font-size: 40px;
+    font-weight: 600;
+    color: #282828;
+    line-height: 110.00000000000001%;
+    letter-spacing: 0%;
+}
+
+.contact__short__box {
+    width: 548px;
+    padding: 32px;
+    border-radius: 20px;
+    background-color: #F1F3F4;
+}
+
+.contact__icon__wrapper {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.isit {
+    padding-bottom: 76px;
+}
+
+.contact__bottom {
+    width: 100%;
+    border-radius: 20px;
+    background-image: url(/img/map.png);
+    background-repeat: no-repeat;
+    background-size: 100%;
+    background-position: center;
+    height: 350px;
+}
+
+/* CATEGORY */
+
+.categories__form {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin: 40px 0;
+}
+
+.label__wrapper,
+.select__wrapper,
+.checkbox__wrapper {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.label__wrapper {
+    width: 260px;
+}
+
+.label__wrapper input {
+    width: 50%;
+}
+
+.label__wrapper input:focus,
+.select__wrapper select:focus {
+    border: 1px solid cyan;
+}
+
+.label__wrapper input,
+.select__wrapper select {
+    padding: 8px 16px;
+    border: 1px solid #DDDDDD;
+    border-radius: 3px;
+    outline: none;
+    font-size: 16px;
+    font-weight: 500;
+    color: #8B8B8B;
+}
+
+.label__wrapper h3,
+label {
+    font-size: 20px;
+    font-weight: 600;
+    color: #282828;
+    letter-spacing: 0%;
+}
+
+.checkbox__wrapper input {
+    width: 36px;
+    height: 36px;
+    border: 1px solid #DDDDDD;
+    border-radius: 1px;
+}
+
+.products__section__title h2 {
+    font-size: 64px;
+    font-weight: 700;
+    line-height: 110.00000000000001%;
+    letter-spacing: 0%;
+    color: #282828;
+    margin-bottom: 40px;
+}
+
+.products__wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    row-gap: 20px;
+    width: 100%;
+}
+
+.products__card {
+    width: 23%;
+    border-radius: 8px;
+    border: 1px solid #DDDDDD;
+}
+
+.products__info {
+    padding: 32px;
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.products__info div {
+    display: flex;
+    gap: 16px;
+    align-items: flex-end;
+}
+
+.products__title {
+    font-size: 20px;
+    font-weight: 500;
+    color: #282828;
+    letter-spacing: 0%;
+}
+
+.products__info h3 {
+    font-size: 40px;
+    font-weight: 600;
+    color: #282828;
+    letter-spacing: 0%;
+}
+
+.products__img__wrapper {
+    width: 100%;
+    position: relative;
+}
+
+.products__img__wrapper img {
+    width: 100%;
+    height: 200px;
+    display: block;
+    border: 1px solid #DDDDDD;
+}
+
+.products__img__wrapper button {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: #339933;
+    padding: 4px 8px;
+    border-radius: 3px;
+    border: none;
+    font-size: 20px;
+    color: #FFFFFF;
+    font-weight: 600;
+}
+
+.old__price {
+    font-size: 20px;
+    font-weight: 500;
+    color: #8B8B8B;
+    letter-spacing: 0%;
+    text-decoration: line-through;
+}
+

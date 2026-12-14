@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/products.css">
+</head>
+
+<body>
+    <!-- HEADER -->
+    <header id="header">
+        <div class="container">
+            <nav class="header__nav">
+                <div class="nav__img__wrapper">
+                    <img src="img/logo.png" alt="logo">
+                </div>
+                <ul class="header__nav__list">
+                    <li>
+                        <a href="main.html">
+                            Main Page
+                        </a>
+                    </li>
+                    <li>
+                        <a href="categories.html">
+                            Categories
+                        </a>
+                    </li>
+                    <li>
+                        <a href="products.html">
+                            All products
+                        </a>
+                    </li>
+                    <li>
+                        <a href="shopping.html">
+                            All sales
+                        </a>
+                    </li>
+                </ul>
+                <div class="nav__bag__img">
+                    <img src="img/icon.png" alt="icon">
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="products">
+            <div class="container">
+                <div class="products__section__title">
+                    <h2>
+                        All products
+                    </h2>
+                </div>
+                <form action="#" class="categories__form">
+                    <div class="label__wrapper">
+                        <h3>Price</h3>
+                        <input type="number" name="fromPrice" placeholder="from" id="fromPrice">
+                        <input type="number" name="toPrice" placeholder="to" id="toPrice">
+                    </div>
+                    <div class="checkbox__wrapper">
+                        <label for="checkbox">Discounted items</label>
+                        <input type="checkbox" name="checkbox" id="checkbox">
+                    </div>
+                    <div class="select__wrapper">
+                        <label for="sorted">Sorted</label>
+                        <select id="sorted">
+                            <option value="by default">by default</option>
+                            <option value="newest">newest</option>
+                            <option value="price: high-low">price: high-low</option>
+                            <option value="price: low-high">price: low-high</option>
+                        </select>
+                    </div>
+                </form>
+                <div class="products__wrapper">
+
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section id="contact">
+            <div class="container">
+                <div class="contact__section__title">
+                    <h2>
+                        Contact
+                    </h2>
+                </div>
+                <div class="contact__main__wrapper">
+                    <div class="contact__top">
+                        <div class="contact__tall__box">
+                            <div class="contact__info">
+                                <p class="contact__phone">
+                                    Phone
+                                </p>
+                                <h3 class="contact__phone__number">
+                                    +7 (499) 350-66-04
+                                </h3>
+                            </div>
+                        </div>
+                        <div class="contact__short__box">
+                            <div class="contact__info">
+                                <p class="contact__socials">
+                                    Socials
+                                </p>
+                                <div class="contact__icon__wrapper">
+                                    <img src="img/ic-instagram.png" alt="ic-instagram">
+                                    <img src="img/ic-whatsapp.png" alt="ic-whatsapp">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact__middle">
+                        <div class="contact__tall__box">
+                            <div class="contact__info">
+                                <p class="contact__address">
+                                    Address
+                                </p>
+                                <h3 class="contact__address__number">
+                                    Dubininskaya Ulitsa, 96, Moscow, Russia, 115093
+                                </h3>
+                            </div>
+                        </div>
+                        <div class="contact__short__box isit">
+                            <div class="contact__info">
+                                <p class="contact__hours">
+                                    Working Hours
+                                </p>
+                                <h3 class="contact__working">
+                                    24 hours a day
+                                </h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact__bottom">
+
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/products.js"></script>
+</body>
+
+</html>
